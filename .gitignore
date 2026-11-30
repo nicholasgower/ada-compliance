@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Audit output
+audit.json
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
