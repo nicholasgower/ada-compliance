@@ -7,6 +7,9 @@ prioritised remediation report.
 
 WCAG 2.2 AA · WCAG 2.1 AA · Section 508 context · Python 3.9+ · MIT
 
+**[Read the usage guide →](docs/usage.md)** — installation, a worked audit, script flags, CI use,
+and troubleshooting.
+
 ## What it does
 
 - **Frames the legal question** — public entity (Title II), business (Title III), federal agency
